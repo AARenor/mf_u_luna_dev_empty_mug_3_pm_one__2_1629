@@ -6,7 +6,7 @@ TEXT = "The plant has started using me to hold its pens. I’m a mug, not statio
 
 
 def output_dir() -> Path:
-    return Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
+    return Path(os.environ.get("MAKEFUN_OUTPUT_DIR", os.environ.get("OUTPUT_DIR", "/output")))
 
 
 def main() -> None:
